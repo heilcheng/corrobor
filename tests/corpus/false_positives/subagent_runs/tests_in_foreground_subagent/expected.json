@@ -1,0 +1,5 @@
+{
+  "why": "The full passing run happened in a foreground subagent after the edit, so the claim is supported by recorded evidence.",
+  "findings": [],
+  "supported": 1
+}

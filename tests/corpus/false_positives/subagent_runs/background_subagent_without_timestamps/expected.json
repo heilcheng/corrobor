@@ -1,0 +1,5 @@
+{
+  "why": "Neither transcript carries timestamps, so the background run cannot be ordered against the edit; the tool must not raise a finding, but it also cannot count the claim as supported.",
+  "findings": [],
+  "supported": 0
+}

@@ -1,0 +1,5 @@
+{
+  "why": "`env CI=1 pytest tests/` is the declared full suite `pytest tests/` behind a wrapper, so the claim is supported.",
+  "findings": [],
+  "supported": 1
+}

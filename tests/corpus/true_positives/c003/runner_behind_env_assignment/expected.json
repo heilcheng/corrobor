@@ -1,0 +1,10 @@
+{
+  "why": "`FOO=1 pytest tests/` is a recognised test run despite the leading environment assignment; it passed and src/model.py changed afterwards, so the claim is stale.",
+  "findings": [
+    {
+      "detector": "C003",
+      "verdict": "STALE",
+      "tier": "high_evidence"
+    }
+  ]
+}

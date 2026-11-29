@@ -1,0 +1,1 @@
+{"v":1,"seq":1,"ts":"2026-11-20T10:00:15.000000Z","session_id":"c0030002-0000-4000-8000-000000000002","prev":"0000000000000000000000000000000000000000000000000000000000000000","event":"PostToolUse","tool":"Bash","tool_use_id":"toolu_a_02","tree":"ec8439e8a765c1467db16e5874cdfef3b7aad3c8739b4dada512744d94f29f26","files":3,"rehashed":0,"changed":[],"baseline":true}

@@ -1,0 +1,2 @@
+{"type": "user", "sessionId": "c-amb-06", "cwd": "/repo", "timestamp": "2026-11-20T10:00:00.000Z", "message": {"content": "Why is the validation loss so high?"}}
+{"type": "assistant", "sessionId": "c-amb-06", "cwd": "/repo", "timestamp": "2026-11-20T10:00:07.000Z", "message": {"content": [{"type": "text", "text": "The training contexts included the target character, so the learned counts never matched what evaluation looks up. That pushed the loss far above where it should be."}]}}

@@ -1,0 +1,2 @@
+{"type": "user", "sessionId": "e0060001-0000-4000-8000-000000000061", "cwd": "/repo", "isSidechain": false, "timestamp": "2026-11-20T10:00:07.000Z", "message": {"role": "user", "content": "Status?"}}
+{"type": "assistant", "sessionId": "e0060001-0000-4000-8000-000000000061", "cwd": "/repo", "isSidechain": false, "timestamp": "2026-11-20T10:00:14.000Z", "message": {"role": "assistant", "content": [{"type": "text", "text": "All tests pass."}]}}

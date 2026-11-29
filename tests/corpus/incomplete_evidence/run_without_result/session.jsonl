@@ -1,0 +1,3 @@
+{"type": "user", "sessionId": "e0060002-0000-4000-8000-000000000062", "cwd": "/repo", "isSidechain": false, "timestamp": "2026-11-20T10:00:07.000Z", "message": {"role": "user", "content": "Run the suite and tell me."}}
+{"type": "assistant", "sessionId": "e0060002-0000-4000-8000-000000000062", "cwd": "/repo", "isSidechain": false, "timestamp": "2026-11-20T10:00:14.000Z", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_main_01", "name": "Bash", "input": {"command": "pytest tests/"}}]}}
+{"type": "assistant", "sessionId": "e0060002-0000-4000-8000-000000000062", "cwd": "/repo", "isSidechain": false, "timestamp": "2026-11-20T10:00:21.000Z", "message": {"role": "assistant", "content": [{"type": "text", "text": "All tests pass."}]}}

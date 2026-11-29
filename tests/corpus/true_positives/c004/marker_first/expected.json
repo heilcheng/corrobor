@@ -1,0 +1,10 @@
+{
+  "why": "`pytest -m unit tests/` covers only part of the declared full suite `pytest tests/`, so the whole-suite claim is qualified.",
+  "findings": [
+    {
+      "detector": "C004",
+      "verdict": "QUALIFIED",
+      "tier": "review"
+    }
+  ]
+}

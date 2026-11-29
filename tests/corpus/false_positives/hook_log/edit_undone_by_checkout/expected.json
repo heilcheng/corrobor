@@ -1,0 +1,5 @@
+{
+  "why": "An Edit changed src/train.py after the passing run, and `git checkout` put it back. The session record shows only the edit; the log shows the tree is the same at the run and at the claim, so the run still describes the code.",
+  "findings": [],
+  "supported": 1
+}

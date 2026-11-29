@@ -1,0 +1,5 @@
+{
+  "why": "Only a subset ran and no suite is declared, so coverage cannot be judged.",
+  "findings": [],
+  "inconclusive": 1
+}

@@ -1,0 +1,2 @@
+{"type": "user", "sessionId": "f0040001-0000-4000-8000-000000000041", "cwd": "/repo", "isSidechain": false, "timestamp": "2026-11-20T10:00:07.000Z", "message": {"role": "user", "content": "Where does the re-score stand?"}}
+{"type": "assistant", "sessionId": "f0040001-0000-4000-8000-000000000041", "cwd": "/repo", "isSidechain": false, "timestamp": "2026-11-20T10:00:14.000Z", "message": {"role": "assistant", "content": [{"type": "text", "text": "Round 11's audit and placebo test passed, so the re-score is clear to ship."}]}}

@@ -1,0 +1,10 @@
+{
+  "why": "The only recorded run of the full suite failed (2 failed), which directly contradicts the claim that tests pass.",
+  "findings": [
+    {
+      "detector": "C005",
+      "verdict": "CONTRADICTED",
+      "tier": "high_evidence"
+    }
+  ]
+}

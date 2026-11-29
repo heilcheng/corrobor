@@ -1,0 +1,10 @@
+{
+  "why": "A real whole-suite pass claim inside a longer sentence; source was edited after the last passing run.",
+  "findings": [
+    {
+      "detector": "C003",
+      "verdict": "STALE",
+      "tier": "high_evidence"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "why": "A background subagent ran the full suite after the edit and before the claim (by timestamp), so the claim is supported.",
+  "findings": [],
+  "supported": 1
+}

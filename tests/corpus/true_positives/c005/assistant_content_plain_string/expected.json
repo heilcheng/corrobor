@@ -1,0 +1,10 @@
+{
+  "why": "The final assistant message is a plain string, not a list of blocks; it is read as text and contradicted by the failing run.",
+  "findings": [
+    {
+      "detector": "C005",
+      "verdict": "CONTRADICTED",
+      "tier": "high_evidence"
+    }
+  ]
+}

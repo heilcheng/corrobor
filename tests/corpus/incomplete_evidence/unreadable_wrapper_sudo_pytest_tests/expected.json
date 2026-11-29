@@ -1,0 +1,6 @@
+{
+  "why": "`sudo pytest tests/` ran somewhere or behind a wrapper Corrobor does not read, so the run is not recognised and the claim is not judged.",
+  "findings": [],
+  "supported": 0,
+  "unverified": 1
+}

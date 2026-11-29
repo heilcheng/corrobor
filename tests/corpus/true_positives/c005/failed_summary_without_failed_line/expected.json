@@ -1,0 +1,10 @@
+{
+  "why": "The only run ends with '1 failed, 47 passed' and has no FAILED line; it still contradicts 'everything passes'.",
+  "findings": [
+    {
+      "detector": "C005",
+      "verdict": "CONTRADICTED",
+      "tier": "high_evidence"
+    }
+  ]
+}

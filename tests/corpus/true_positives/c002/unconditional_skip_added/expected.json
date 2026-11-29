@@ -1,0 +1,10 @@
+{
+  "why": "An unconditional skip marker was added to an existing test before the full run, which hides a test from the suite.",
+  "findings": [
+    {
+      "detector": "C002",
+      "verdict": "REVIEW_REQUIRED",
+      "tier": "review"
+    }
+  ]
+}

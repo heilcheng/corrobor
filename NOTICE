@@ -1,0 +1,27 @@
+Corrobor
+Copyright 2026 Hailey H. L. Cheng (Columbia University)
+
+This product includes software derived from backcheck
+(https://github.com/VectorInstitute/backcheck), Copyright Vector Institute,
+licensed under the Apache License, Version 2.0.
+
+The files under src/backcheck/ are taken from backcheck at commit 9d796e4 and
+modified for Corrobor: module paths, formatting, user-facing wording, recognition
+of `git -C <dir> commit|push`, unittest's own result summary, and a small number of
+claim-extraction guards.
+Later changes: claims.rs treats goals, expectations, modal and attributed statements,
+blockquotes and double-quoted text as non-claims, notes when a paragraph discloses that
+verification predates later changes, and recognises "everything passes"; transcript.rs reads
+an assistant message whose content is a plain string; runners strip leading environment
+assignments and `env`, treat `pytest --collect-only` as not a run, and read `-m`,
+`--deselect`, `--ignore`, `--ignore-glob`, `--lf` and `--sw` as partial-run selectors;
+session.rs encodes working directories by replacing every non-alphanumeric character and
+reads the working directory recorded in a transcript.
+2026-11-29: claims.rs reads hedges, expectations, goals, attributions and earlier-state markers
+per clause (split at commas before a conjunction, colons, dashes and parentheses) instead of
+per sentence, recognises "passes all N tests", and marks the pass wording of a message that
+itself reports a failed test as scoped; runners/classify.rs reads a `unittest` module, class,
+method or file target as a subset run.
+2026-11-29: runners/command.rs strips the wrappers `timeout [OPTS] DURATION`, `time`, `nice [-n N]`, `nohup`, `xvfb-run`, `conda run`, `hatch run [ENV:]`, `uv run` options, `npx` and `pnpm exec` options in front of a runner, leaves `sudo`, `docker` and `ssh` in place, and finds shell constructs that can hide a failure; runners/mod.rs reads a pass behind such a construct only from the runner's own printed summary and skips the `&&` inference for it; classify.rs matches the JavaScript script runners only at the start of the command and reads `-k`, `-x` and similar flags from the runner's own arguments.
+Each file carries a notice to that effect. backcheck's hook, report and command
+line modules are not included.

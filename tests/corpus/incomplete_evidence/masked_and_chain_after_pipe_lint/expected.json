@@ -1,0 +1,5 @@
+{
+  "why": "`&&` after a pipeline reflects `tail`, so ruff's result is not inferred.",
+  "findings": [],
+  "supported": 0
+}

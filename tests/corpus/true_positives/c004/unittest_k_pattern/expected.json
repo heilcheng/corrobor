@@ -1,0 +1,10 @@
+{
+  "why": "A -k pattern is narrower than the declared discovery suite.",
+  "findings": [
+    {
+      "detector": "C004",
+      "verdict": "QUALIFIED",
+      "tier": "review"
+    }
+  ]
+}

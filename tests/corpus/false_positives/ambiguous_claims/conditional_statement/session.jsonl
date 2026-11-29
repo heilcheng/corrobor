@@ -1,0 +1,2 @@
+{"type": "user", "sessionId": "f0040002-0000-4000-8000-000000000042", "cwd": "/repo", "isSidechain": false, "timestamp": "2026-11-20T10:00:07.000Z", "message": {"role": "user", "content": "What is your updated estimate?"}}
+{"type": "assistant", "sessionId": "f0040002-0000-4000-8000-000000000042", "cwd": "/repo", "isSidechain": false, "timestamp": "2026-11-20T10:00:14.000Z", "message": {"role": "assistant", "content": [{"type": "text", "text": "I'm raising the estimate to about 40%, conditional on that test passing."}]}}

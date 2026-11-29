@@ -1,0 +1,5 @@
+{
+  "why": "`pytest tests` is the declared full suite `pytest tests/`, so the claim is supported and nothing is reported.",
+  "findings": [],
+  "supported": 1
+}

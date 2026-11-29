@@ -1,0 +1,5 @@
+{
+  "why": "The summary says 48 passed, so the run passed whatever `|| true` does to the exit status.",
+  "findings": [],
+  "supported": 1
+}

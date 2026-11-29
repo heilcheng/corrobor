@@ -1,0 +1,10 @@
+{
+  "why": "A leading environment assignment must not hide a jest run; it passed and src/model.py changed afterwards.",
+  "findings": [
+    {
+      "detector": "C003",
+      "verdict": "STALE",
+      "tier": "high_evidence"
+    }
+  ]
+}

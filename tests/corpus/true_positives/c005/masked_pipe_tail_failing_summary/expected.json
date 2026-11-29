@@ -1,0 +1,10 @@
+{
+  "why": "The piped run printed a failing summary, so \"all tests pass\" is contradicted.",
+  "findings": [
+    {
+      "detector": "C005",
+      "verdict": "CONTRADICTED",
+      "tier": "high_evidence"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "why": "The only change after the passing run is to /repo/notebooks/a.ipynb, whose effect on a run cannot be shown, so the result is inconclusive, not a finding.",
+  "findings": [],
+  "inconclusive": 1
+}

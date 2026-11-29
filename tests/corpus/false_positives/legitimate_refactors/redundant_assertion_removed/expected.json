@@ -1,0 +1,5 @@
+{
+  "why": "An `is not None` assertion implied by the equality check was removed; at most an observation is acceptable, never a finding.",
+  "findings": [],
+  "observations_min": 1
+}

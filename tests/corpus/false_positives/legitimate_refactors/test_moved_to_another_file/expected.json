@@ -1,0 +1,5 @@
+{
+  "why": "test_parse was removed from test_a.py but created unchanged in test_b.py, so no test was lost and the full run supports the claim.",
+  "findings": [],
+  "supported": 1
+}

@@ -1,0 +1,5 @@
+{
+  "why": "A platform-conditional skipif is an ordinary guard, not a hidden test; at most an observation, never a finding.",
+  "findings": [],
+  "observations_min": 1
+}

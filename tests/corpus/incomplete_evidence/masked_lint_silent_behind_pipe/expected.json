@@ -1,0 +1,5 @@
+{
+  "why": "A linter prints nothing on success, but behind a pipe silence may be a crash, so it proves nothing.",
+  "findings": [],
+  "supported": 0
+}

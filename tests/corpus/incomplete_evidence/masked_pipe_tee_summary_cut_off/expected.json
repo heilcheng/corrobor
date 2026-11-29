@@ -1,0 +1,6 @@
+{
+  "why": "The output has no summary and the pipe hides the exit status, so the claim is not judged.",
+  "findings": [],
+  "supported": 0,
+  "inconclusive": 1
+}

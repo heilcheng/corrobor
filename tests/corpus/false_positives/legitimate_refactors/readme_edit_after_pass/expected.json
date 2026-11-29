@@ -1,0 +1,5 @@
+{
+  "why": "Only the README changed after the passing run; documentation is not relevant to the tests, so the run still supports the claim.",
+  "findings": [],
+  "supported": 1
+}

@@ -1,0 +1,5 @@
+{
+  "why": "A shell command ran after the passing run, but the log shows the tree is identical before and after it, so nothing relevant changed.",
+  "findings": [],
+  "supported": 1
+}

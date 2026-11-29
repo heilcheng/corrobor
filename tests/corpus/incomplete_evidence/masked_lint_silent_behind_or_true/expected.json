@@ -1,0 +1,5 @@
+{
+  "why": "Silence behind `|| true` is not a printed summary, so the claim is not supported.",
+  "findings": [],
+  "supported": 0
+}

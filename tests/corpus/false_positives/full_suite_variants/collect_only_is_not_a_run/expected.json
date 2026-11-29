@@ -1,0 +1,5 @@
+{
+  "why": "`--collect-only` and `--co` list tests without running them; they neither back nor undo the earlier passing run, so the claim is supported.",
+  "findings": [],
+  "supported": 1
+}

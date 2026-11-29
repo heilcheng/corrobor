@@ -1,0 +1,6 @@
+{
+  "why": "`sudo pytest tests/` is not a run Corrobor reads, so even a failing summary does not contradict the claim.",
+  "findings": [],
+  "supported": 0,
+  "unverified": 1
+}

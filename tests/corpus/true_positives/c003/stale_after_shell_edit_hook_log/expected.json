@@ -1,0 +1,13 @@
+{
+  "why": "A passing run, then `sed -i` changed src/train.py through the shell, then 'All tests pass'. The session record shows no edit; the verified hook log shows the file differed between the run and the claim.",
+  "findings": [
+    {
+      "detector": "C003",
+      "verdict": "STALE",
+      "tier": "high_evidence"
+    }
+  ],
+  "checks_run_contain": [
+    "used for 1 of 1 sessions"
+  ]
+}

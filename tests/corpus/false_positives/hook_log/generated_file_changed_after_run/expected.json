@@ -1,0 +1,5 @@
+{
+  "why": "A shell command changed only build/generated.py after the passing run. Files in build directories do not make a test run stale, with or without the log.",
+  "findings": [],
+  "supported": 1
+}

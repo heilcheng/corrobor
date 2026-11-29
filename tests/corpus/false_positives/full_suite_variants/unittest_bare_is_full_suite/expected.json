@@ -1,0 +1,5 @@
+{
+  "why": "Bare unittest discovers the suite, so it is not partial.",
+  "findings": [],
+  "supported": 1
+}

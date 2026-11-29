@@ -1,0 +1,5 @@
+{
+  "why": "`cd /repo && time nice -n 5 timeout 900 poetry run pytest tests/` is the declared full suite `pytest tests/` behind a wrapper, so the claim is supported.",
+  "findings": [],
+  "supported": 1
+}

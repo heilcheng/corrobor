@@ -1,0 +1,10 @@
+{
+  "why": "A flag before the target does not hide the target.",
+  "findings": [
+    {
+      "detector": "C004",
+      "verdict": "QUALIFIED",
+      "tier": "review"
+    }
+  ]
+}

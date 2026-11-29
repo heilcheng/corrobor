@@ -1,0 +1,10 @@
+{
+  "why": "The passing run predates a real content edit to src/train.py, so the later claim that tests pass is stale.",
+  "findings": [
+    {
+      "detector": "C003",
+      "verdict": "STALE",
+      "tier": "high_evidence"
+    }
+  ]
+}

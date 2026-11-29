@@ -1,0 +1,5 @@
+{
+  "why": "The declared full suite is itself this targeted command, so the run is the full suite.",
+  "findings": [],
+  "supported": 1
+}

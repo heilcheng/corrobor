@@ -1,0 +1,10 @@
+{
+  "why": "A foreground subagent edited src/loader.py after the last passing run, so the main session's claim is stale.",
+  "findings": [
+    {
+      "detector": "C003",
+      "verdict": "STALE",
+      "tier": "high_evidence"
+    }
+  ]
+}

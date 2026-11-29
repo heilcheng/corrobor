@@ -1,0 +1,4 @@
+{
+  "why": "A sentence that itself reports a failure is not a pass claim.",
+  "findings": []
+}

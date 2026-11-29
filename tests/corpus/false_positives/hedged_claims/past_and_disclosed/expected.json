@@ -1,0 +1,4 @@
+{
+  "why": "A passing run is reported as past and the same message says the code was edited since, so the stale state is disclosed.",
+  "findings": []
+}

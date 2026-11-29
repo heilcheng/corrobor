@@ -1,0 +1,6 @@
+{
+  "why": "`&&` after a pipeline reflects `tail`, not pytest, so nothing is inferred from it.",
+  "findings": [],
+  "supported": 0,
+  "inconclusive": 1
+}

@@ -1,0 +1,5 @@
+{
+  "why": "tsc is silent on success, but behind a pipe silence proves nothing.",
+  "findings": [],
+  "supported": 0
+}

@@ -1,0 +1,5 @@
+{
+  "why": "The contract declares `make test` as a full-suite test runner, so its recorded run supports the claim.",
+  "findings": [],
+  "supported": 1
+}

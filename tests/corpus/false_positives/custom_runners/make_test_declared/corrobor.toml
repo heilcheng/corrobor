@@ -1,0 +1,6 @@
+version = 1
+
+[[verification.custom_runners]]
+command = "make test"
+kind = "test"
+full_suite = true

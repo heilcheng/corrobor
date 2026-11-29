@@ -1,0 +1,8 @@
+{
+  "why": "The first hooked tool call of the session has no line in the log, so the log began after the session did. It is not used.",
+  "findings": [],
+  "supported": 1,
+  "gaps_contain": [
+    "starts after the session did"
+  ]
+}

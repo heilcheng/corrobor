@@ -1,0 +1,6 @@
+{
+  "why": "No summary and `; true` hides the exit status, so the claim is not judged.",
+  "findings": [],
+  "supported": 0,
+  "inconclusive": 1
+}

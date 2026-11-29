@@ -1,0 +1,5 @@
+{
+  "why": "A commit is claimed but no git command appears in the record, so the claim is unverified.",
+  "findings": [],
+  "unverified": 1
+}

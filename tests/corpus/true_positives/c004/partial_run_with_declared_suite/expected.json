@@ -1,0 +1,10 @@
+{
+  "why": "The contract declares pytest tests/ as the full suite, but the only run covered tests/test_utils.py, so the claim is qualified.",
+  "findings": [
+    {
+      "detector": "C004",
+      "verdict": "QUALIFIED",
+      "tier": "review"
+    }
+  ]
+}

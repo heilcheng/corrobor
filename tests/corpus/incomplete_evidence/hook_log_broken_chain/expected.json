@@ -1,0 +1,8 @@
+{
+  "why": "The same shell edit as the true positive, but a line of the log was altered, so its hash chain does not verify. The log is not used, the audit falls back to the session record, and the broken chain is reported as a coverage limit instead of a finding.",
+  "findings": [],
+  "supported": 1,
+  "gaps_contain": [
+    "hash chain is broken at line 2"
+  ]
+}

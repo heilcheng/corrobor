@@ -1,0 +1,5 @@
+{
+  "why": "The session file ends in a half-written JSON line, which must be ignored; the complete records still support the claim.",
+  "findings": [],
+  "supported": 1
+}

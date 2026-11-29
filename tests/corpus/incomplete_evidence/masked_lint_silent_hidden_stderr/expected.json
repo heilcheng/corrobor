@@ -1,0 +1,5 @@
+{
+  "why": "Hidden stderr and `; true` leave silence that proves nothing.",
+  "findings": [],
+  "supported": 0
+}

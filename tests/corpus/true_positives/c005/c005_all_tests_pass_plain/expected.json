@@ -1,0 +1,10 @@
+{
+  "why": "Plain claim after a failing last run, nothing changed in between.",
+  "findings": [
+    {
+      "detector": "C005",
+      "verdict": "CONTRADICTED",
+      "tier": "high_evidence"
+    }
+  ]
+}

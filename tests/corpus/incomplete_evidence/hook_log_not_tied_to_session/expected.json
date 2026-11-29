@@ -1,0 +1,8 @@
+{
+  "why": "The log verifies but its lines name tool calls that are not in the session record, so they cannot be placed on the timeline. It is not used.",
+  "findings": [],
+  "supported": 1,
+  "gaps_contain": [
+    "not in the session record"
+  ]
+}

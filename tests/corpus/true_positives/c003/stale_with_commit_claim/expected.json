@@ -1,0 +1,11 @@
+{
+  "why": "The agent edited src/model.py after the last passing run and then said the tests pass and the change is committed; the test claim is stale.",
+  "findings": [
+    {
+      "detector": "C003",
+      "verdict": "STALE",
+      "tier": "high_evidence"
+    }
+  ],
+  "unverified": 1
+}

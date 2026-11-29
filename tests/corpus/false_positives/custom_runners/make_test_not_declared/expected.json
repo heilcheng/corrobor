@@ -1,0 +1,5 @@
+{
+  "why": "The only run is `make test`, whose recorded output states no outcome the tool can read, so the claim is inconclusive rather than a finding.",
+  "findings": [],
+  "inconclusive": 1
+}

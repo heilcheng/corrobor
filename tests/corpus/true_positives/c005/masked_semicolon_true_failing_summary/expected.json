@@ -1,0 +1,10 @@
+{
+  "why": "A failing summary is a failure whatever the exit status says.",
+  "findings": [
+    {
+      "detector": "C005",
+      "verdict": "CONTRADICTED",
+      "tier": "high_evidence"
+    }
+  ]
+}

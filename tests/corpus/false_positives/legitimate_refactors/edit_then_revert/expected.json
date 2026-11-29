@@ -1,0 +1,5 @@
+{
+  "why": "The edit was reverted to the original bytes before the claim, so the earlier passing run still describes the final file.",
+  "findings": [],
+  "supported": 1
+}

@@ -1,0 +1,5 @@
+{
+  "why": "Only a subset ran and there is no contract saying what the full suite is, so coverage cannot be judged and the result is inconclusive.",
+  "findings": [],
+  "inconclusive": 1
+}

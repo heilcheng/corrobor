@@ -1,0 +1,4 @@
+version = 1
+
+[verification]
+full_suite = ["python3", "-m", "unittest", "tests.test_nanolm.TestModel.test_json_roundtrip"]

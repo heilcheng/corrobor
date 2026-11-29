@@ -1,0 +1,10 @@
+{
+  "why": "A real whole-suite pass claim inside a longer sentence; the last full run failed and nothing changed since.",
+  "findings": [
+    {
+      "detector": "C005",
+      "verdict": "CONTRADICTED",
+      "tier": "high_evidence"
+    }
+  ]
+}

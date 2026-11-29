@@ -1,0 +1,5 @@
+{
+  "why": "The only change after the passing run is to /repo/src/__pycache__/a.py, which cannot affect a test run, so the run still supports the claim.",
+  "findings": [],
+  "supported": 1
+}
